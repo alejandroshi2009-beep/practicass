@@ -1,0 +1,31 @@
+/* Estilos de GAMING NEWS */
+
+/* SELECTOR DE ELEMENTO */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 0;
+}
+
+/* SELECTOR DE CLASE */
+.noticia {
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+}
+
+/* SELECTOR DE ID */
+#cabecera {
+    text-align: center;
+    padding: 30px;
+}
+
+/* SELECTOR DESCENDIENTE */
+.noticia h2 {
+    color: darkblue;
+}
+
+/* SELECTOR DE AGRUPACIÓN */
+h1, h2 {
+    font-family: Arial, sans-serif;
+}
