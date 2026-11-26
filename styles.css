@@ -29,3 +29,59 @@ body {
 h1, h2 {
     font-family: Arial, sans-serif;
 }
+/* Colores de la cabecera */
+#cabecera {
+    background-color: #15152b;
+    color: white;
+}
+
+/* Color del menú */
+#menu {
+    background-color: red;
+    padding: 15px;
+    text-align: center;
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Colores de las noticias */
+.noticia {
+    background-color: rgb(240, 240, 240);
+}
+
+/* Colores de los titulares */
+.noticia h2 {
+    color: #1e3a8a;
+}
+/* Modelo de cajas */
+* {
+    box-sizing: border-box;
+}
+
+/* Primera noticia */
+.noticia:nth-child(2) {
+    width: 90%;
+    padding: 10px;
+    border: 2px solid black;
+    margin: 15px auto;
+}
+
+/* Segunda noticia */
+.noticia:nth-child(3) {
+    width: 85%;
+    padding: 20px;
+    border: 4px dashed blue;
+    margin: 25px auto;
+}
+
+/* Tercera noticia */
+.noticia:nth-child(4) {
+    width: 80%;
+    padding: 30px;
+    border: 5px double red;
+    margin: 35px auto;
+}
