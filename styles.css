@@ -85,3 +85,39 @@ h1, h2 {
     border: 5px double red;
     margin: 35px auto;
 }
+/* Imágenes de los videojuegos */
+.noticia img {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: 15px auto;
+    border: 3px solid #1e3a8a;
+}
+
+/* Categorías */
+.noticia span {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 8px;
+}
+
+/* Contenedor */
+.contenedor {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Pie de página */
+#pie {
+    background-color: #15152b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* Efecto al pasar el ratón */
+.noticia:hover {
+    background-color: lightgray;
+}
